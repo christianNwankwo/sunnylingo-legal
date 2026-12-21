@@ -16,33 +16,37 @@
 </head>
 <body>
   <main class="card">
-    <span class="pill">Designed for Families • Kids Safe</span>
+    <span class="pill">Designed for Families • Kids Safe • iOS &amp; Android</span>
     <h1>SunnyLingo Privacy Policy</h1>
-    <p><strong>Effective Date:</strong> December 18, 2026</p>
-    <p>SunnyLingo is a kid-safe language-learning app designed for children ages 4–8 and their families. Protecting children's privacy is foundational to how we build the app.</p>
+    <p><strong>Effective Date:</strong> December 21, 2026</p>
+    <p>SunnyLingo is a kid-safe language-learning app for iOS, iPadOS, and Android designed for children ages 4–8 and their families. Protecting children's privacy is foundational to how we build the app.</p>
 
     <h2>1. Zero Personal Data Collection</h2>
     <ul>
       <li>We do <strong>not</strong> require user accounts, email addresses, or cloud sign-in.</li>
-      <li>All child buddy names, learning progress, streaks, stickers, and wardrobe choices are stored <strong>locally on your device only</strong> and are explicitly excluded from cloud backup (<code>allowBackup="false"</code>).</li>
+      <li>All child buddy names, learning progress, streaks, stickers, and wardrobe choices are stored <strong>locally on your device only</strong> and are explicitly excluded from cloud backup (<code>NSURLIsExcludedFromBackupKey</code> for iCloud on iOS/iPadOS, and <code>allowBackup="false"</code> on Android).</li>
       <li>We do <strong>not</strong> collect advertising IDs, precise location, contacts, photos, or behavioral analytics.</li>
-      <li>SunnyLingo contains <strong>no third-party advertising SDKs</strong> and no social networks or external links accessible to children.</li>
+      <li>SunnyLingo contains <strong>no third-party advertising or analytics SDKs</strong> and no social networks or external links accessible to children.</li>
     </ul>
 
-    <h2>2. Microphone Use ("Say It!" Pronunciation Game)</h2>
-    <p>The optional microphone permission (<code>RECORD_AUDIO</code>) is used solely when a child plays the "Say It!" speaking mini-game. Audio is processed by your device's built-in speech recognition service (such as Google Speech Services), which may process speech online if an offline language pack is not installed on the device. SunnyLingo itself never records, stores, or receives any audio recordings. Parents can also use Practice Mode without granting microphone permission.</p>
+    <h2>2. Microphone &amp; Speech Recognition ("Say It!" Pronunciation Game)</h2>
+    <ul>
+      <li><strong>On iOS &amp; iPadOS:</strong> The optional microphone and Apple Speech Recognition permissions are used solely when a child plays the "Say It!" mini-game. SunnyLingo strictly enforces <strong>on-device speech recognition only</strong> (<code>requiresOnDeviceRecognition = true</code>), so your child's voice is never transmitted to Apple's servers or any third-party server. For languages without on-device recognition support on the device, SunnyLingo automatically uses Practice Mode with no microphone access required.</li>
+      <li><strong>On Android:</strong> The optional microphone permission (<code>RECORD_AUDIO</code>) is used solely during the "Say It!" mini-game. Audio is processed by your device's built-in speech recognition service (such as Google Speech Services), which may process speech online if an offline language pack is not installed on the device.</li>
+      <li><strong>On all platforms:</strong> SunnyLingo itself never records, stores, or receives any audio recordings, and Practice Mode always works without microphone permission.</li>
+    </ul>
 
     <h2>3. Notifications (Optional Parent Reminder)</h2>
-    <p>Parents may optionally enable a local daily practice reminder behind the Parent Gate. Notifications are scheduled locally on your device using Android WorkManager and do not require push tokens or remote servers.</p>
+    <p>Parents may optionally enable a daily practice reminder behind the Parent Gate. Reminders are scheduled <strong>locally on your device</strong> (using Apple <code>UNUserNotificationCenter</code> on iOS/iPadOS and Android WorkManager on Android) and never use push tokens or remote servers.</p>
 
     <h2>4. In-App Purchases &amp; Parent Gate</h2>
-    <p>Optional purchases to unlock additional islands and languages are processed securely by <strong>Google Play Billing</strong> and are strictly protected behind a math-based <strong>Parent Gate</strong>. We never see or store payment card information.</p>
+    <p>Optional purchases to unlock additional islands and sibling profiles are processed securely by <strong>Apple App Store / StoreKit 2</strong> (including Apple Family Sharing / Ask to Buy on iOS &amp; iPadOS) or <strong>Google Play Billing</strong> (on Android), and are strictly protected behind a math-based <strong>Parent Gate</strong>. We never see or store payment card information.</p>
 
     <h2>5. Deleting Your Data</h2>
     <p>Parents can reset a child's progress or permanently delete any child profile anytime inside <strong>Parent Corner</strong>, or remove all local data by uninstalling the app.</p>
 
-    <h2>6. Children's Privacy Compliance (COPPA &amp; GDPR-K)</h2>
-    <p>SunnyLingo complies with the Children's Online Privacy Protection Act (COPPA), GDPR-K, and Google Play's Families Policy. We do not knowingly collect personal information from children under 13.</p>
+    <h2>6. Children's Privacy Compliance (COPPA, GDPR-K &amp; Store Policies)</h2>
+    <p>SunnyLingo complies with the Children's Online Privacy Protection Act (COPPA), GDPR-K, Apple's App Store Kids Category guidelines, and Google Play's Families Policy. We do not knowingly collect personal information from children under 13.</p>
 
     <h2>7. Contact</h2>
     <p>Questions about privacy or family safety? Email us at <strong>sunny2score@gmail.com</strong>.</p>
